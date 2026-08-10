@@ -1,3 +1,5 @@
+
+
 # Steps
 
 ## 1. Prepare dependency
@@ -6,7 +8,7 @@
 
 ## 2. Generate setup files
 `(sudo) ./raft-setup.sh`
-Password is stored in password.txt
+Password is stored in `passwords.txt`
 
 Before doing step (3), you will need to prefund all the account used for smart contract
 by properly configuring `genesis.json`.
